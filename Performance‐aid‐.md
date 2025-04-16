@@ -16,11 +16,9 @@ Cumulative Layout Shift
 - een metric die Google gebruikt om in te zien hoe visueel stabiel de pagina's op jouw website zijn zoals je ziet is dat 0.18s en ook dit kan iets sneller volgens de lighthouse test
 
 
+Speed Index
+- de Speed Index bepaalt onder meer wat de laadtijd is van de verschillende zichtbare delen van een webpagina en dat is 2,8s volgens de lighthouse test is dat goed
+
 
 ## Dit is het resultaat voor desktop
 ![image](https://github.com/user-attachments/assets/3cd7145a-5313-4fc2-89bd-67675dde5920) 
-
-
-
-Speed Index
-- de Speed Index bepaalt onder meer wat de laadtijd is van de verschillende zichtbare delen van een webpagina en dat is 2,8s volgens de lighthouse test is dat goed
