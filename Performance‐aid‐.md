@@ -29,4 +29,3 @@ Er zit een groot verschil tussen:
 - total blocking time (tel slechter) 
 - cumulative layout shift (tel beter) 
 - speed index (tel beter) 
-- 
