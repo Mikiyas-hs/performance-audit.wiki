@@ -21,4 +21,12 @@ Speed Index
 
 
 ## Dit is het resultaat voor desktop
-![image](https://github.com/user-attachments/assets/3cd7145a-5313-4fc2-89bd-67675dde5920) 
+![image](https://github.com/user-attachments/assets/3cd7145a-5313-4fc2-89bd-67675dde5920)
+
+Er zit een groot verschil tussen:
+- First contentful paint (tel slechter)
+- largest contentful paint (tel slechter
+- total blocking time (tel slechter) 
+- cumulative layout shift (tel beter) 
+- speed index (tel beter) 
+- 
